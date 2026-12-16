@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-234200-4050-ErdosMaximumModulusPointCountLowerLimit",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "8596649074cffeda00fd231d1b5618311b8e9533f7c8ce546ad067306eb3b22e",
+      "source": {
+        "revision": "8f02bc62fa25deb8dbc31c02044637e8bfe523bf",
+        "path": "README.md",
+        "sha256": "d443c8a40eda48137fcb43c99653f0d948de50e50070f75da8bbad80743d0d68",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Hayman [Ha74], Problem 2.16, second question on the number of maximum-modulus points tending to infinity. Erdős Problems 1117, second displayed question.",
+        "prior_credit": "Paul Erdős posed the question as recorded by Hayman. Adi Glücksam and Leticia Pardo-Simón proved divergence for counts of arcs of near-maximum modulus, with separating arcs of small modulus."
+      },
+      "reading": {
+        "en": {
+          "statement": "For a positive real radius $r$, let $M_f(r)=\\max_{|z|=r}|f(z)|$ and let $\\nu_f(r)$ count the distinct points $z$ on the circle $|z|=r$ at which $|f(z)|=M_f(r)$.\n\nCan a single entire function satisfying the assumptions have the following limit behavior?\n\n$$\n\\liminf_{r\\to+\\infty}\\nu_f(r)=+\\infty\n$$\n\nEquivalently, can one function have at least any prescribed number of maximum-modulus points on every sufficiently large circle?",
+          "title": "Erdős’s question on the lower limit of the number of maximum-modulus points",
+          "value": "This target makes the eventual lower bound precise for exact maximum-modulus points on all sufficiently large circles."
+        },
+        "zh": {
+          "statement": "对任意正实数半径 $r$，记 $M_f(r)=\\max_{|z|=r}|f(z)|$，并用 $\\nu_f(r)$ 表示圆周 $|z|=r$ 上满足 $|f(z)|=M_f(r)$ 的不同点的个数。\n\n是否存在一个满足上述假设的整函数，具有以下极限行为？\n\n$$\n\\liminf_{r\\to+\\infty}\\nu_f(r)=+\\infty\n$$\n\n也就是说，对任意给定的点数下界，能否在所有充分大的半径上都达到这个下界？",
+          "title": "埃尔德什关于最大模点数下极限的问题",
+          "value": "这个形式化目标明确要求所有充分大的圆周上的精确最大模点数都达到给定下界。"
+        }
+      }
+    }
+  }
 }
